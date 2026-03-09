@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Successful - Snippy</title>
+  <link rel="stylesheet" href="landing.css">
+  <style>
+    .success-container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    .success-card {
+      background: white;
+      border-radius: 1rem;
+      padding: 3rem;
+      max-width: 500px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+    .success-icon {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+    }
+    .success-card h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .success-card p {
+      color: var(--text-light);
+      margin-bottom: 2rem;
+      line-height: 1.7;
+    }
+    .next-steps {
+      background: var(--bg-light);
+      border-radius: 0.5rem;
+      padding: 1.5rem;
+      margin-top: 2rem;
+      text-align: left;
+    }
+    .next-steps h3 {
+      font-size: 1.125rem;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .next-steps ol {
+      margin-left: 1.5rem;
+      color: var(--text-light);
+    }
+    .next-steps li {
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="success-container">
+    <div class="success-card">
+      <div class="success-icon">✅</div>
+      <h1>Payment Successful!</h1>
+      <p>Thank you for subscribing to Snippy Pro. Your account has been upgraded.</p>
+      
+      <div id="loading" class="checkout-loading">
+        <div class="spinner"></div>
+        <p>Verifying payment...</p>
+      </div>
+
+      <div id="success-content" class="hidden">
+        <div class="next-steps">
+          <h3>Next Steps:</h3>
+          <ol>
+            <li>Install the Snippy Chrome extension if you haven't already</li>
+            <li>Sign in with your Google account</li>
+            <li>Your Pro features are now active!</li>
+            <li>Check your email for a receipt</li>
+          </ol>
+        </div>
+        <div style="margin-top: 2rem;">
+          <a href="https://chrome.google.com/webstore" class="btn btn-primary btn-large" target="_blank">
+            Install Extension
+          </a>
+        </div>
+      </div>
+
+      <div id="error-content" class="hidden">
+        <p style="color: var(--error);">There was an issue verifying your payment. Please contact support.</p>
+        <a href="landing.html" class="btn btn-secondary" style="margin-top: 1rem;">Return to Home</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Verify payment session
+    async function verifyPayment() {
+      const urlParams = new URLSearchParams(window.location.search);
+      const sessionId = urlParams.get('session_id');
+
+      if (!sessionId) {
+        document.getElementById('loading').classList.add('hidden');
+        document.getElementById('error-content').classList.remove('hidden');
+        return;
+      }
+
+      try {
+        // Call your backend to verify the session
+        const API_BASE_URL = 'https://your-api-domain.com/api'; // Replace with your backend URL
+        const response = await fetch(`${API_BASE_URL}/verify-session/${sessionId}`);
+        
+        if (!response.ok) {
+          throw new Error('Verification failed');
+        }
+
+        const data = await response.json();
+        
+        if (data.success) {
+          document.getElementById('loading').classList.add('hidden');
+          document.getElementById('success-content').classList.remove('hidden');
+        } else {
+          throw new Error('Payment not confirmed');
+        }
+      } catch (error) {
+        console.error('Error verifying payment:', error);
+        document.getElementById('loading').classList.add('hidden');
+        document.getElementById('error-content').classList.remove('hidden');
+      }
+    }
+
+    // Verify on page load
+    verifyPayment();
+  </script>
+</body>
+</html>

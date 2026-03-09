@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snippy - Text Expander for Chrome | Type Faster, Work Smarter</title>
+  <meta name="description" content="Snippy is a powerful text expander for Chrome. Create shortcuts that expand into full text with a simple Tab press. Boost your productivity today.">
+  <link rel="stylesheet" href="landing.css">
+  <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">✂️</span>
+        <span class="logo-text">Snippy</span>
+      </div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="https://chrome.google.com/webstore" class="btn-nav" target="_blank">Install Extension</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Type Faster, Work Smarter
+          <span class="gradient-text">with Text Expansion</span>
+        </h1>
+        <p class="hero-description">
+          Snippy transforms your typing workflow. Create shortcuts that expand into full text, 
+          email templates, code snippets, and more—all with a simple Tab press.
+        </p>
+        <div class="hero-cta">
+          <a href="https://chrome.google.com/webstore" class="btn btn-primary btn-large" target="_blank">
+            Install Free Extension
+          </a>
+          <a href="#pricing" class="btn btn-secondary btn-large">
+            View Pricing
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">10x</div>
+            <div class="stat-label">Faster Typing</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">∞</div>
+            <div class="stat-label">Unlimited Snippets</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Privacy First</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="demo-box">
+          <div class="demo-header">
+            <div class="demo-dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="demo-title">Snippy Demo</div>
+          </div>
+          <div class="demo-content">
+            <div class="demo-line">
+              <span class="demo-text">Type: </span>
+              <span class="demo-shortcut">greeting</span>
+              <span class="demo-tab">[Tab]</span>
+            </div>
+            <div class="demo-arrow">↓</div>
+            <div class="demo-line expanded">
+              <span class="demo-text">Expands to: </span>
+              <span class="demo-expansion">Hello! Thank you for reaching out. How can I help you today?</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Everything You Need to Type Faster</h2>
+        <p>Powerful features designed to boost your productivity</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Lightning Fast</h3>
+          <p>Expand text instantly with a single Tab press. No delays, no lag—just pure speed.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌐</div>
+          <h3>Works Everywhere</h3>
+          <p>Works on any website—Gmail, Slack, Notion, GitHub, and more. No limitations.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">☁️</div>
+          <h3>Cloud Sync</h3>
+          <p>Your snippets sync across all your devices. Access them anywhere, anytime.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Privacy First</h3>
+          <p>Your data is encrypted and stored securely. We never read your snippets.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📝</div>
+          <h3>Multi-line Support</h3>
+          <p>Create complex templates with multiple lines, paragraphs, and formatting.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3>Easy Management</h3>
+          <p>Beautiful dashboard to organize, edit, and manage all your snippets effortlessly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2>How It Works</h2>
+        <p>Get started in minutes</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Install the Extension</h3>
+            <p>Add Snippy to Chrome in seconds. No setup required.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Create Your Snippets</h3>
+            <p>Define shortcuts and their expansions in the dashboard.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Type & Expand</h3>
+            <p>Type your shortcut anywhere and press Tab to expand instantly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>Simple, Transparent Pricing</h2>
+        <p>Choose the plan that works for you</p>
+      </div>
+      <div class="pricing-grid">
+        <!-- Free Plan -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Free</h3>
+            <div class="pricing-price">
+              <span class="price-amount">$0</span>
+              <span class="price-period">forever</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ Up to 10 snippets</li>
+            <li>✓ Basic text expansion</li>
+            <li>✓ Works on all websites</li>
+            <li>✓ Local storage only</li>
+          </ul>
+          <a href="https://chrome.google.com/webstore" class="btn btn-outline btn-block" target="_blank">
+            Get Started Free
+          </a>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>Pro</h3>
+            <div class="pricing-price">
+              <span class="price-amount">$9</span>
+              <span class="price-period">/month</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ Unlimited snippets</li>
+            <li>✓ Cloud sync across devices</li>
+            <li>✓ Advanced templates</li>
+            <li>✓ Priority support</li>
+            <li>✓ Export/Import snippets</li>
+            <li>✓ Team collaboration (coming soon)</li>
+          </ul>
+          <button class="btn btn-primary btn-block" id="pro-checkout-btn">
+            Start Pro Trial
+          </button>
+        </div>
+
+        <!-- Lifetime Plan -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Lifetime</h3>
+            <div class="pricing-price">
+              <span class="price-amount">$199</span>
+              <span class="price-period">one-time</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ Everything in Pro</li>
+            <li>✓ Lifetime access</li>
+            <li>✓ All future features</li>
+            <li>✓ No recurring charges</li>
+            <li>✓ Best value</li>
+          </ul>
+          <button class="btn btn-primary btn-block" id="lifetime-checkout-btn">
+            Buy Lifetime
+          </button>
+        </div>
+      </div>
+      <p class="pricing-note">
+        All plans include a 14-day money-back guarantee. Cancel anytime.
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Ready to Boost Your Productivity?</h2>
+        <p>Join thousands of users who type faster with Snippy</p>
+        <div class="cta-buttons">
+          <a href="https://chrome.google.com/webstore" class="btn btn-primary btn-large" target="_blank">
+            Install Extension
+          </a>
+          <a href="#pricing" class="btn btn-secondary btn-large">
+            View Pricing
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <span class="logo-icon">✂️</span>
+            <span class="logo-text">Snippy</span>
+          </div>
+          <p>Text expansion made simple. Type faster, work smarter.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="https://chrome.google.com/webstore" target="_blank">Install</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Snippy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Stripe Checkout Modal (hidden by default) -->
+  <div id="checkout-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div id="checkout-container">
+        <div class="checkout-loading">
+          <div class="spinner"></div>
+          <p>Loading checkout...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="landing.js"></script>
+</body>
+</html>
